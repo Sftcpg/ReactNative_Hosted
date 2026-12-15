@@ -1,0 +1,96 @@
+buildscript {
+  // Buildscript is evaluated before everything else
+  def kotlin_version = rootProject.ext.has("kotlinVersion")
+      ? rootProject.ext.get("kotlinVersion")
+      : project.properties["AlinmaPayLib_kotlinVersion"]
+
+  repositories {
+    google()
+    mavenCentral()
+  }
+
+  dependencies {
+    classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+  }
+}
+
+/**
+ * Helpers
+ */
+def getExtOrDefault(name) {
+  return rootProject.ext.has(name)
+      ? rootProject.ext.get(name)
+      : project.properties["AlinmaPayLib_" + name]
+}
+
+def getExtOrIntegerDefault(name) {
+  return rootProject.ext.has(name)
+      ? rootProject.ext.get(name)
+      : project.properties["AlinmaPayLib_" + name].toInteger()
+}
+
+/**
+ * Plugins
+ */
+apply plugin: "com.android.library"
+apply plugin: "kotlin-android"
+
+/**
+ * REQUIRED for React Native 0.83
+ */
+apply plugin: "com.facebook.react"
+
+/**
+ * Disable codegen (legacy / bridge-based library)
+ */
+
+
+/**
+ * Android config
+ */
+android {
+  namespace "com.alinmapaylib"
+
+  // 🔴 AGP 8+ REQUIRES THIS (NOT compileSdkVersion)
+  compileSdk getExtOrIntegerDefault("compileSdkVersion")
+
+  defaultConfig {
+    minSdk getExtOrIntegerDefault("minSdkVersion")
+    targetSdk getExtOrIntegerDefault("targetSdkVersion")
+  }
+
+  buildTypes {
+    release {
+      minifyEnabled false
+    }
+  }
+
+  compileOptions {
+    sourceCompatibility JavaVersion.VERSION_17
+    targetCompatibility JavaVersion.VERSION_17
+  }
+
+  kotlinOptions {
+    jvmTarget = "17"
+  }
+}
+
+/**
+ * Repositories
+ */
+repositories {
+  google()
+  mavenCentral()
+}
+
+/**
+ * Dependencies
+ */
+def kotlin_version = getExtOrDefault("kotlinVersion")
+
+dependencies {
+  // React Native (resolved by app)
+    implementation "com.facebook.react:react-android"
+
+  implementation "org.jetbrains.kotlin:kotlin-stdlib:$kotlin_version"
+}
