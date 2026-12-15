@@ -38,7 +38,7 @@ and transaction inquiries.
 
   Version   Details of Change   Changed Sections        Date
   --------- ------------------- ----------------------- -------------
-  3.0.3     Base Version        Initial documentation   25-Feb-2026
+  1.0.0     Base Version        Initial documentation   15-Dec-2026
 
 ## Requirements
 
@@ -334,5 +334,5 @@ integration requirements.
 
 **AlinmaPay -- Payment Gateway Integration Kit**
 
--   **Document Version:** 3.0.3
--   **Last Updated:** 25 February 2026
+-   **Document Version:** 1.0.0
+-   **Last Updated:** 15 Dec 2026
