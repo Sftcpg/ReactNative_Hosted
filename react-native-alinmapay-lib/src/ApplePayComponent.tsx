@@ -217,21 +217,17 @@ const ApplePayComponent = ({
 export default ApplePayComponent;
 
 
-Apple Pay Result:{ authCode: '810366',
+Apple Pay Result:{ authCode: '',
   transactionDateTime: 'December 14, 2026 2:05 PM',
-  signature: '24136a5244e5932b27fb17738e14c782b491160a2dcb0d313205878debc5ce12',
-  terminalId: 'TER5392572',
+  signature: '',
+  terminalId: '',
   additionalDetails: { userData: '{entry1:entry1}' },
-  transactionId: '2634814846147643993',
+  transactionId: '',
   amountDetails: { amount: '1.00', originalAmount: '1.00' },
   responseCode: '000',
-  rrn: '634811218106',
+  rrn: '',
   result: 'SUCCESS',
-  orderDetails: { orderId: 'ABC001', description: 'Purchase of product' },
+  orderDetails: { orderId: '', description: 'Purchase of product' },
   responseDescription: 'Transaction Successful',
-  cardDetails: { maskedCard: '506968XXXXXX4146', cardBrand: 'MADA' },
+  cardDetails: { maskedCard: '', cardBrand: 'MADA' },
   paymentMethod: 'APPLEPAY' }
-
-// {"authCode":"695661","transactionDateTime":"December 14, 2026 2:33 PM","signature":"bee9ab25a17be575322ce0887a9201fd1c70068b1d02971b290e24df8a9f7ec7","terminalId":"TER5392572","additionalDetails":{"userData":"{entry1:entry1}"},"transactionId":"2634814949473563550","amountDetails":{"amount":"1.00","originalAmount":"1.00"},"responseCode":"000","rrn":"634811211863","result":"SUCCESS","orderDetails":{"orderId":"ABC001","description":"Purchase of product"},"responseDescription":"Transaction Successful","cardDetails":{"maskedCard":"506968XXXXXX4146","cardBrand":"MADA"},"paymentMethod":"APPLEPAY"}
-// {"authCode":"824422","transactionDateTime":"December 14, 2026 2:36 PM","signature":"17344977f4a015f0490ed8f409b5e1cec52201cfab53770468e0b9221181fba7","terminalId":"TER5392572","additionalDetails":{"userData":"{entry1:entry1}"},"transactionId":"2634814860378961008","amountDetails":{"amount":"1.00","originalAmount":"1.00"},"responseCode":"000","rrn":"634811210834","result":"SUCCESS","orderDetails":{"orderId":"ABC001","description":"Purchase of product"},"responseDescription":"Transaction Successful","cardDetails":{"maskedCard":"506968XXXXXX4146","cardBrand":"MADA"},"paymentMethod":"APPLEPAY"}
-// {"transactionDateTime":"December 14, 2026 2:38 PM","signature":"d66cef423fa5f858772942a3a2a030881dd967ac25fefd305e488fee52f76dad","terminalId":"TER5392572","additionalDetails":{"userData":"{entry1:entry1}"},"transactionId":"2634814624888750272","amountDetails":{"amount":"1.00","originalAmount":"1.00"},"responseCode":"551","rrn":"634811212885","result":"FAILURE","orderDetails":{"orderId":"ABC001","description":"Purchase of product"},"responseDescription":"Insufficient funds (Client to Contact Bank)","cardDetails":{"maskedCard":"506968XXXXXX4146","cardBrand":"MADA"},"paymentMethod":"APPLEPAY"}
